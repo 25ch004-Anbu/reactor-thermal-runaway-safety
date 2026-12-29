@@ -1,0 +1,12 @@
+{
+  "project_id": "K-03",
+  "data_origin": "standard_safety_equations",
+  "baseline": {
+    "T_C": 95.0,
+    "dT_ad_K": 132.9639889196676,
+    "TMR_ad_h": 0.5387233770441047,
+    "Semenov_Se": 2.659137775679637,
+    "Se_crit": 0.36787944117144233,
+    "runaway_risk": true
+  }
+}
